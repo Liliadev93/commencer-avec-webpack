@@ -1,0 +1,18 @@
+# dépendances
+node_modules/
+
+# build
+dist/
+
+# variables sensibles
+.env
+
+# logs
+*.log
+
+# système
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
